@@ -47,6 +47,7 @@
 - [ ] [An in-depth look at Database Indexing](https://www.freecodecamp.org/news/database-indexing-at-a-glance-bb50809d48bd/)
 - [ ] [How to Implement and Use Database Indexes](https://www.progress.com/tutorials/odbc/using-indexes)
 - [ ] [DB Indexing in System Design Interviews - B-tree, Geospatial, Inverted Index](https://www.youtube.com/watch?v=BHCSL_ZifI0)
+- [ ] [Database Indexing for Interviews: The 15-Minute Mental Model](https://interviewnoodle.com/database-indexing-for-interviews-the-15-minute-mental-model-6bac4d02e4a9)
 - [ ] **Build project:** Load millions of rows into PostgreSQL and benchmark queries with B-tree, composite, partial, and GIN indexes using `EXPLAIN ANALYZE`
 
 ### 7. OAuth2
