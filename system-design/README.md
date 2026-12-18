@@ -17,13 +17,13 @@
 - [ ] **Build project:** Build a bank-transfer service in Spring Boot that demonstrates rollback, optimistic locking, pessimistic locking, and transaction isolation anomalies
 
 ### 3. Message Queues & Event-Driven Architecture
-- [ ] [Message Queues in System Design](https://levelup.gitconnected.com/message-queues-in-system-design-0440a1221023)
-- [ ] [Common Problems in Message Queues [With Solutions]](https://medium.com/@vinciabhinav7/common-problems-in-message-queues-with-solutions-f0703c0bd5af)
-- [ ] [System Design: Message Deduplication System](https://medium.com/@aditimishra_541/system-design-message-deduplication-system-afb4679c3c00)
-- [ ] [When to Use Kafka or RabbitMQ in System Design](https://rushi1807.medium.com/when-to-use-kafka-or-rabbitmq-in-system-design-f69723331b31)
-- [ ] [System Design: Push vs Pull architecture paradigms](https://medium.com/@guptaabhinav206/system-design-push-vs-pull-architecture-paradigms-d9803b87419a)
-- [ ] [Message Queues Guide [2026 Edition]](https://interviewnoodle.com/message-queues-guide-2026-edition-ce8b7002fbd7)
-- [ ] **Build project:** Build an order-processing workflow (Kafka, RabbitMQ, or SQS/SNS) including producer/consumer, DLQ, retry policy, and an outbox-based publisher
+- [x] [Message Queues in System Design](https://levelup.gitconnected.com/message-queues-in-system-design-0440a1221023)
+- [x] [Common Problems in Message Queues [With Solutions]](https://medium.com/@vinciabhinav7/common-problems-in-message-queues-with-solutions-f0703c0bd5af)
+- [x] [System Design: Message Deduplication System](https://medium.com/@aditimishra_541/system-design-message-deduplication-system-afb4679c3c00)
+- [x] [When to Use Kafka or RabbitMQ in System Design](https://rushi1807.medium.com/when-to-use-kafka-or-rabbitmq-in-system-design-f69723331b31)
+- [x] [System Design: Push vs Pull architecture paradigms](https://medium.com/@guptaabhinav206/system-design-push-vs-pull-architecture-paradigms-d9803b87419a)
+- [x] [Message Queues Guide [2026 Edition]](https://interviewnoodle.com/message-queues-guide-2026-edition-ce8b7002fbd7)
+- [x] **Build project:** Build an order-processing workflow (Kafka, RabbitMQ, or SQS/SNS) including producer/consumer, DLQ, retry policy, and an outbox-based publisher
 
 ### 4. Caching
 - [ ] [Mastering the Art of Caching for System Design Interviews](https://www.designgurus.io/blog/caching-system-design-interview)
